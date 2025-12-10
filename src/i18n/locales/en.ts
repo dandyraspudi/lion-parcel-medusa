@@ -1,0 +1,121 @@
+export default {
+  loading: "Your Request is In Progress",
+  receipt: {
+    createdAt: "created",
+    createdAtV2: "created at",
+    estimation: "estimate",
+    shipper: "shipper",
+    receiver: "receiver",
+    destination: "destination",
+    home: "home",
+    office: "office",
+    goodsValue: "good value",
+    totalCost: "total cost",
+    shippingCost: "shipment",
+    shippingCostV2: "Shipment",
+    insurance: "insurance",
+    totalWeight: "total weight",
+    taxBm: "Tax/BM",
+    others: "other",
+    othersV2: "Other",
+    downloadApps:
+      "Download Lion Parcel App via Appstore or Playstore and track your package now!",
+    toc: "T&C : lionparcel.com/sk",
+    goodValue: "good value",
+    currencyDisplayGoodValue: "{value} USD",
+    goodsPrice: "goods price",
+    returnFee: "return fee",
+    returnFeeV2: "Return",
+    returnCost: "return cost",
+    codFee: "COD Fee",
+    dfodFee: "DFOD Fee",
+    returStatement: "*if return",
+    senderPage: "Scissors for shipper",
+    terms: "Terms and Conditions Apply.",
+    info: "For more information: https://lionparcel.com/sk",
+    infoTracking:
+      "to track your\npackage in real\ntime!",
+    infoTrackingPrn: {
+      info1: "Want to know the",
+      info2: "status of your package? ",
+      info3: "Track it in real-time!",
+      info4: ""
+    },
+    scanHere: "scan here"
+  },
+  invoice: {
+    date: "date",
+    shipperName: "shipper name",
+    shipperPhone: "shipper phone",
+    shipperAddress: "shipper address",
+    conssigneeID: "ID consignee",
+    postCode: "post code",
+    conssigneeName: "consignee name",
+    conssigneePhone: "consignee phone",
+    conssigneeEmail: "consignee email",
+    conssigneeAddress: "consignee address",
+    signatureOfShipper: "Signature of Shipper",
+    itemDescription: "Item Description/ Komoditi",
+    unitValue: "Unit Value/Harga Barang",
+    qty: "Quantity/Jumlah",
+    totalValue: "Total Value/Total Harga Barang",
+    weight: "Weight/Berat",
+    note:
+      "*Note : Publish rate not include tax fee (Ongkos kirim tidak termasuk biaya pajak)",
+    term:
+      "I declare all the information contained in this invoice to be true and correct, and i am willing to bear\nany cost if the information is incorrect. (Saya menyatakan semua informasi yang berada di invoice\nini adalah benar dan saya bersedia menanggung biaya jika informasi yang saya berikan salah)",
+    commodity: "commodity",
+    HSCODE: "HSCODE",
+    unitValueGoods: "unit value goods",
+    totalItem: "total item",
+    totalValueGoods: "total value goods",
+    totalWeight: "total weight"
+  },
+  onProcessStt: {
+    filter: {
+      searchPlaceholder: "Search for STT number"
+    },
+    table: {
+      sttNumber: "STT number",
+      shipmentNumber: "Shipment ID",
+      destination: "Destination Address",
+      status: "Latest Status",
+      adjustmentStatus: "Adjustment Status",
+      serviceType: "Service Type",
+      bookingDate: "Booking Date",
+      lastUpdate: "Last Updated",
+      bookingFor: "Booking For",
+      destinationCity: "Destination city"
+    }
+  },
+  revamp: {
+    booking: {
+      shippingRate: "Shipping rate",
+      codAmount: "COD amount",
+      heavyWeightSurcharge: "Heavyweight surcharge",
+      totalPieces: "Total pcs",
+
+      billedTo: "Billed to",
+      paymentMethod: "Payment method",
+      publishRatesShippingSurcharge: "Publish rates + shipping surcharge",
+      originForwardRates: "Origin forward rates",
+      destinationForwardRates: "Destination forward rates",
+      totalShippingRates: "Total shipping rates",
+      commoditySurcharge: "Commodity surcharge",
+      heavyWeightAdditionalSurcharge: "Heavyweight surcharge",
+      documentSurcharge: "Document surcharge",
+      woodPackingSurcharge: "Wood packing surcharge",
+      totalSurcharge: "Total surcharge",
+      protectionFee: "Protection fee",
+      protectionAdminFee: "Protection admin fee",
+      codItemPrice: "COD item price",
+      codCost: "COD amount",
+      tacticalPromo: "Tactical promo",
+      campaignPromo: "Campaign promo",
+      totalRates: "Total rates",
+      chargesPayableByRecipient: "Charges payable by recipient",
+      taxEstimate: "Tax estimate",
+      returnCost: "Return cost",
+    }
+  }
+};

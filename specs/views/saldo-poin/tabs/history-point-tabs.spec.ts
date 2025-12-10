@@ -1,0 +1,29 @@
+import HistoryPoinTabs from "@/app/ui/views/saldo-poin/tabs/history-poin-tabs.vue";
+import { mount } from "@vue/test-utils";
+import {
+  setSearch,
+  getHistoryPoinSaldoList,
+} from "../../../mocks/controllers/saldo-poin-controller";
+
+describe("Test HistoryPoinTabs", () => {
+  const factory = () => mount(HistoryPoinTabs);
+  it("should render HistoryPoinTabs", () => {
+    const wrapper = factory();
+    expect(wrapper).toBeDefined();
+    wrapper.unmount();
+  });
+  it("should test function on filter search", () => {
+    const wrapper = factory();
+    wrapper.vm.onSearch();
+    wrapper.vm.clearSearch();
+    expect(setSearch).toHaveBeenCalled();
+    expect(getHistoryPoinSaldoList).toHaveBeenCalled();
+  });
+  it("should set errorTimeRange when time range more than 30 days", () => {
+    const wrapper = factory();
+    const startDate = new Date();
+    const endDate = new Date(new Date().setDate(new Date().getDate() + 32));
+    wrapper.vm.setPeriode([startDate, endDate]);
+    expect(wrapper.vm.isErrorTimeRange).toBeTruthy();
+  });
+});

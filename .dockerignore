@@ -1,0 +1,14 @@
+.git
+.gitignore
+.dockerignore
+.husky
+coverage
+dist
+node_modules
+specs
+npm-debug.log
+README.md
+prn-template.text
+pull_request_template.md
+Dockerfile
+
